@@ -1,0 +1,6 @@
+url: https://github.com/LiMuZiAn/dsh-PXWorkspace
+name: LiMuZiAn/dsh-PXWorkspace
+category: ui
+description:
+  en: R&D workbench plugin with six panels for approvals, knowledge base, workflows, agents, team library and daily reports, providing 81 host tools and HTTP endpoints.
+  zh: 研发工作台统一插件，提供协同审批、知识库、工作流、智能体、团队库、工作日报六个面板，含 81 个 Host 工具与兼容 HTTP 端点。
