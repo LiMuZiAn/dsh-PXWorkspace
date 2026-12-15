@@ -1,0 +1,46 @@
+{
+  "name": "dsh-PXWorkspace",
+  "version": "1.0.0",
+  "description": "dsh-PXWorkspace（我的工作台统一插件）：合并原 dsh-suite-collab / kb / workflow / agent / hub / team / daily 七个插件及 workflowAN / workflowMakerAN / kb-tools / kbAN / agentAN-orchestrator / shared-collab 本地插件，保留原有面板、工具、纪律段、HTTP 端点与数据。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client/index.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "icon": "icon.svg",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "suite",
+    "workbench",
+    "kb",
+    "workflow",
+    "agent",
+    "hub",
+    "daily"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "dshSuiteVersion": "0.2.0.0"
+}

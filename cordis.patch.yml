@@ -1,0 +1,5 @@
+# dsh-PXWorkspace：我的工作台统一插件（协同 / 知识库 / 工作流 / 智能体 / 共享枢纽 / 团队库 / 工作日报）
+- insert:
+    - id: dsh-PXWorkspace
+      name: dsh-PXWorkspace
+      config: {}
