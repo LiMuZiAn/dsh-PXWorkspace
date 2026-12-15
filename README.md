@@ -56,37 +56,6 @@ GitHub 源码安装需要仓库可被访问，并可在依赖中写 `"dsh-PXWork
 3. 将 `dsh-PXWorkspace` 加入 `dsh.profile.bundles`；
 4. 重启 DSH 或刷新页面。
 
-### 上架到 dsh-market 社区插件市场
-
-dsh-market 的插件目录来自 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)，不是 dsh-market 本仓库。上架步骤：
-
-1. Fork [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)。
-2. 在 `data/plugins/` 下新增 `LiMuZiAn__dsh-PXWorkspace.yml`，内容复制仓库里的 `market/LiMuZiAn__dsh-PXWorkspace.yml`：
-
-   ```yaml
-   url: https://github.com/LiMuZiAn/dsh-PXWorkspace
-   name: LiMuZiAn/dsh-PXWorkspace
-   category: ui
-   description:
-     en: R&D workbench plugin with six panels for approvals, knowledge base, workflows, agents, team library and daily reports, providing 81 host tools and HTTP endpoints.
-     zh: 研发工作台统一插件，提供协同审批、知识库、工作流、智能体、团队库、工作日报六个面板，含 81 个 Host 工具与兼容 HTTP 端点。
-   ```
-
-3. 提交 PR。不要手改 awesome-dsh-plugin 的 README（由脚本生成），PR 最多 3 条。
-4. 合并后 dsh-market 与官网自动收录（通常一天内）。
-
-提交前检查：
-
-- `package.json` 已声明 `dsh.bundle`（本仓库已声明，指向 `./cordis.patch.yml`）。
-- 仓库创建满 1 天，并给仓库添加 `dsh-plugin` topic。
-- 插件是真实可用代码，描述与功能一致。
-- 可选：在 GitHub Release 附上预构建 tarball，并在条目加 `tarball:`：
-
-  ```yaml
-  tarball: https://github.com/LiMuZiAn/dsh-PXWorkspace/releases/download/v1.0.0/dsh-PXWorkspace-1.0.0.tgz
-  ```
-
-- 可选：仓库根放 `screenshots.json`，列出 1-8 张 GitHub 托管截图路径。
 
 ### 自建 DSH 插件索引（可选）
 
